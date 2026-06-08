@@ -306,7 +306,10 @@ function checkPassword() {
         .trim()
         .toLowerCase();
 
-    if(password === "i love you mayya") {
+    if(
+        password === "i love you mayya" ||
+        password === "i love you laxmi" 
+    ) {
 
         document.getElementById("lock-screen").style.display = "none";
         document.getElementById("website-content").style.display = "block";
